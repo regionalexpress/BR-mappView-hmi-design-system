@@ -1,4 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  B&R mappView HMI Design System | Chart.styles
+  Author: regionalexpress
+  Last updated: 2026-11-28
+
+  Group: Chart
+  Overview: Charts and gauges, including series, axes, and cursors
+  Styles ID: chartStyles
+  Included types:
+    BarChart, BarChartItem, BarChartThreshold, DonutChart, DonutChartItem, LinearGauge,
+    LineChart, LineChartGraph, LineChartIndexAxis, LineChartTimeAxis,
+    LineChartXAxisIndexCursor, LineChartXAxisMsTimeCursor, LineChartXAxisTimeCursor,
+    LineChartYAxis, PieChart, PieChartItem, RadialGauge, XYChart
+
+  Project versions:
+    Automation Studio: 6.5.3.11
+    ARsim / Automation Runtime: 6.6.2
+    mappView: 6.6.0
+-->
 <Styles id="chartStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   
   <!-- BarChart: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/barchart/widgets/barchart/barchart.html -->

@@ -1,4 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  B&R mappView HMI Design System | Drawing.styles
+  Author: regionalexpress
+  Last updated: 2026-11-28
+
+  Group: Drawing
+  Overview: Geometric shapes and lines with color variants
+  Styles ID: drawingStyles
+  Included types:
+    Ellipse, Line, Rectangle
+
+  Project versions:
+    Automation Studio: 6.5.3.11
+    ARsim / Automation Runtime: 6.6.2
+    mappView: 6.6.0
+-->
 <Styles id="drawingStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
   <!-- Ellipse: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/drawing/ellipse/ellipse.html -->

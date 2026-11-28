@@ -1,4 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  B&R mappView HMI Design System | Data.styles
+  Author: regionalexpress
+  Last updated: 2026-11-28
+
+  Group: Data
+  Overview: Alarm and audit lists, tables, favorites, and user management
+  Styles ID: dataStyles
+  Included types:
+    AlarmHistory, AlarmHistoryDialog, AlarmLine, AlarmLineDialog, AlarmList,
+    AlarmListDialog, AuditList, AuditListDialog, FavoriteWatch, Table, TableDialog,
+    TableItem, TableItemDateTime, TableItemImageList, UserList, UserListDialog
+
+  Project versions:
+    Automation Studio: 6.5.3.11
+    ARsim / Automation Runtime: 6.6.2
+    mappView: 6.6.0
+-->
 <Styles id="dataStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
   <!-- AlarmHistory -->

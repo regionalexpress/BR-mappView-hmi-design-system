@@ -1,4 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  B&R mappView HMI Design System | Buttons.styles
+  Author: regionalexpress
+  Last updated: 2026-11-28
+
+  Group: Buttons
+  Overview: Buttons, toggles, checkboxes, and radio buttons
+  Styles ID: myStyles1
+  Included types:
+    Button, CheckBox, HoverButton, MomentaryPushButton, NavigationButton, PushButton,
+    RadioButton, ToggleButton, ToggleSwitch
+
+  Project versions:
+    Automation Studio: 6.5.3.11
+    ARsim / Automation Runtime: 6.6.2
+    mappView: 6.6.0
+-->
 <Styles id="myStyles1" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
   <!-- Button: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/buttons/button/button.html -->

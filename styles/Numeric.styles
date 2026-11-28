@@ -1,4 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  B&R mappView HMI Design System | Numeric.styles
+  Author: regionalexpress
+  Last updated: 2026-11-28
+
+  Group: Numeric
+  Overview: Numeric input and output, sliders, joysticks, and progress bars
+  Styles ID: numericStyles
+  Included types:
+    BasicSlider, Joystick, NumericInput, NumericOutput, ProgressBar, RadialSlider,
+    RangeSlider, XYJoystick
+
+  Project versions:
+    Automation Studio: 6.5.3.11
+    ARsim / Automation Runtime: 6.6.2
+    mappView: 6.6.0
+-->
 <Styles id="numericStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
   <!-- BasicSlider: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/numeric/basicslider/basicslider.html -->

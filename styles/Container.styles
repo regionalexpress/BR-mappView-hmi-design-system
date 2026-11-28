@@ -1,4 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  B&R mappView HMI Design System | Container.styles
+  Author: regionalexpress
+  Last updated: 2026-11-28
+
+  Group: Container
+  Overview: Layout containers, tabs, and grouped controls
+  Styles ID: containerStyles
+  Included types:
+    FlyOut, GridLine, GridLineItem, GroupBox, InfoBanner, RadialButtonBar, TabControl,
+    TabItem
+
+  Project versions:
+    Automation Studio: 6.5.3.11
+    ARsim / Automation Runtime: 6.6.2
+    mappView: 6.6.0
+-->
 <Styles id="containerStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
   <!-- FlyOut: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/container/flyout/flyout.html -->
