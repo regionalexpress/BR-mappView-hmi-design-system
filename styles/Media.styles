@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Styles id="mediaStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!-- PDFViewer: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/media/pdfviewer/pdfviewer.html -->
+  <Style id="default" xsi:type="widgets.brease.PDFViewer"
+    borderColor="#505C60"
+    borderStyle="solid"
+    borderWidth="1px"
+    cornerRadius="3px"
+    margin="0px"
+    opacity="100%"
+    padding="0px"
+  rotation="0deg" />
+
+  <!-- QRViewer: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/media/qrviewer/qrviewer.html -->
+  <Style id="default" xsi:type="widgets.brease.QRViewer"
+    backColor="#262A2B"
+    borderColor="#505C60"
+    borderStyle="solid"
+    borderWidth="1px"
+    color="#B9C4D0"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <!-- VideoPlayer: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/media/videoplayer/videoplayer.html -->
+  <Style id="default" xsi:type="widgets.brease.VideoPlayer"
+    backColor="#262A2B"
+    backGroundGradient=""
+    borderColor="#505C60"
+    borderStyle="solid"
+    borderWidth="1px"
+    cornerRadius="3px"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <!-- WebViewer: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/media/webviewer/webviewer.html -->
+  <Style id="default" xsi:type="widgets.brease.WebViewer"
+    backColor="#262A2B"
+    borderColor="#505C60"
+    borderStyle="solid"
+    borderWidth="1px"
+  cornerRadius="3px" />
+
+  <!-- VNCViewer: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/media/vncviewer/vncviewer.html -->
+  <Style id="default" xsi:type="widgets.brease.VNCViewer"
+    backColor="#262A2B"
+    borderColor="#505C60"
+    borderStyle="solid"
+    borderWidth="1px"
+    controlBarBackColor="#3D4345"
+    controlBarBorderColor="transparent"
+    controlBarBorderStyle="none"
+    controlBarBorderWidth="0px"
+    controlBarCornerRadius="2px 2px 0px 0px"
+    cornerRadius="3px"
+    margin="0px"
+    opacity="100%"
+  shadow="none" />
+
+</Styles>

@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Styles id="chartStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  
+  <!-- BarChart: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/barchart/widgets/barchart/barchart.html -->
+  <Style id="default" xsi:type="widgets.brease.BarChart"
+    axisColor="#B9C4D0"
+    backColor="transparent"
+    bold="false"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="0px"
+    fontName="Arial"
+    fontSize="16px"
+    gridColor="#5C646D"
+    italic="false"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  textColor="#5C646D" />
+
+  <!-- BarChartItem: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/barchart/widgets/barchartitem/barchartitem.html -->
+  <Style id="default" xsi:type="widgets.brease.BarChartItem"
+    backColor="#48C7FF"
+    bold="false"
+    borderColor="transparent"
+    borderWidth="0px"
+    fontName="Arial"
+    fontSize="12px"
+    italic="false"
+    opacity="100%"
+  textColor="#B9C4D0" />
+
+  <!-- BarChartThreshold: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/barchart/widgets/barchartthreshold/barchartthreshold.html -->
+  <Style id="default" xsi:type="widgets.brease.BarChartThreshold"
+    lineColor="#EAAA50"
+    lineWidth="1px"
+    opacity="100%"
+    windowFillColor="transparent"
+    windowLinesColor="transparent"
+  windowLinesWidth="0px" />
+
+  <!-- DonutChart: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/donutchart/widgets/donutchart/donutchart.html -->
+  <Style id="default" xsi:type="widgets.brease.DonutChart"
+    backColor="transparent"
+    backColorInfoBox="#262A2B"
+    bold="false"
+    borderColor="transparent"
+    borderWidth="0px"
+    fontName="Arial"
+    fontSize="16px"
+    italic="false"
+    margin="0px"
+    opacity="100%"
+    padding="0px"
+  textColor="#B9C4D0" />
+
+  <!-- DonutChartItem: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/donutchart/widgets/donutchartitem/donutchartitem.html -->
+  <Style id="default" xsi:type="widgets.brease.DonutChartItem"
+    backColor="#009EE3"
+  opacity="100%" />
+
+  <!-- LinearGauge: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/lineargauge/lineargauge.html -->
+  <Style id="default" xsi:type="widgets.brease.LinearGauge"
+    backColor="transparent"
+    backColorScaleArea1="#8FDDFF"
+    backColorScaleArea2="#48C7FF"
+    backColorScaleArea3="#009EE3"
+    backColorScaleArea4="#2F90FF"
+    backColorScaleArea5="#EAAA50"
+    borderColor="transparent"
+    borderColorArea1="transparent"
+    borderColorArea2="transparent"
+    borderColorArea3="transparent"
+    borderColorArea4="transparent"
+    borderColorArea5="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    borderWidthArea1="0px"
+    borderWidthArea2="0px"
+    borderWidthArea3="0px"
+    borderWidthArea4="0px"
+    borderWidthArea5="0px"
+    majorTicksColor="#B9C4D0"
+    majorTicksWidth="3px"
+    minorTicksColor="#B9C4D0"
+    minorTicksWidth="1px"
+    pointerBackColor="#FF3C50"
+    pointerBorderColor="transparent"
+    pointerBorderWidth="3px"
+    scaleColor="#B9C4D0"
+    scaleFontName="Arial"
+    scaleFontSize="12px"
+    scaleTextColor="#B9C4D0"
+    scaleWidth="3px"
+  unitFontSize="12px" />
+
+  <!-- LineChart: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linechart/linechart.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChart"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    chartBorderColor="#B9C4D0"
+    chartColor="#3D4345"
+    disabledBackColor="transparent"
+    disabledBorderColor="transparent"
+    disabledChartBorderColor="#70767D"
+    disabledChartColor="#464D56"
+    disabledGridColor="#70767D"
+    fontName="Arial"
+    fontSize="12px"
+  gridColor="#5C646D" />
+
+  <!-- LineChartIndexAxis: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linechartindexaxis/linechartindexaxis.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChartIndexAxis"
+    axisColor="#B9C4D0"
+  disabledAxisColor="#70767D" />
+
+  <!-- LineChartTimeAxis: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linecharttimeaxis/linecharttimeaxis.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChartTimeAxis"
+    axisColor="#B9C4D0"
+  disabledAxisColor="#70767D" />
+
+  <!-- LineChartYAxis: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linechartyaxis/linechartyaxis.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChartYAxis"
+    axisColor="#B9C4D0"
+  disabledAxisColor="#70767D" />
+
+  <!-- LineChartGraph: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linechartgraph/linechartgraph.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChartGraph"
+    activeIntersectionPointColor="#FF3C50"
+    disabledFillColor="transparent"
+    disabledIntersectionPointColor="#4F595D"
+    fillColor="transparent"
+    intersectionPointColor="#FF717F"
+    lineColor="#FF717F"
+  lineWidth="2px" />
+
+  <!-- LineChartXAxisIndexCursor: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linechartxaxisindexcursor/linechartxaxisindexcursor.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChartXAxisIndexCursor"
+    activeLineColor="#FF3C50"
+    disabledLineColor="#4F595D"
+    lineColor="#FF3C50"
+  lineWidth="1px" />
+
+  <!-- LineChartXAxisMsTimeCursor: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linechartxaxismstimecursor/linechartxaxismstimecursor.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChartXAxisMsTimeCursor"
+    activeLineColor="#FF3C50"
+    disabledLineColor="#4F595D"
+    lineColor="#FF3C50"
+  lineWidth="1px" />
+
+  <!-- LineChartXAxisTimeCursor: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/linechart/widgets/linechartxaxistimecursor/linechartxaxistimecursor.html -->
+  <Style id="default" xsi:type="widgets.brease.LineChartXAxisTimeCursor"
+    activeLineColor="#FF3C50"
+    disabledLineColor="#4F595D"
+    lineColor="#FF3C50"
+  lineWidth="1px" />
+
+  <!-- PieChart: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/piechart/widgets/piechart/piechart.html -->
+  <Style id="default" xsi:type="widgets.brease.PieChart"
+    backColor="transparent"
+    backColorInfoBox="#262A2B"
+    bold="false"
+    borderColor="transparent"
+    borderWidth="0px"
+    fontName="Arial"
+    fontSize="16px"
+    italic="false"
+    margin="0px"
+    opacity="100%"
+    padding="0px"
+  textColor="#B9C4D0" />
+
+  <!-- PieChartItem: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/piechart/widgets/piechartitem/piechartitem.html -->
+  <Style id="default" xsi:type="widgets.brease.PieChartItem"
+    backColor="#009EE3"
+  opacity="100%" />
+
+  <!-- RadialGauge: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/radialgauge/radialgauge.html -->
+  <Style id="default" xsi:type="widgets.brease.RadialGauge"
+    backColor="transparent"
+    backColorScaleArea1="#4F595D"
+    backColorScaleArea2="#4F595D"
+    backColorScaleArea3="#4F595D"
+    backColorScaleArea4="#4F595D"
+    backColorScaleArea5="#4F595D"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    fontName="Arial"
+    fontSize="16px"
+    margin="0px"
+    pointerBackColor="transparent"
+    pointerPathColor="#B9C4D0"
+    pointerPathWidth="1px"
+    shadow="none"
+  textColor="#B9C4D0" />
+
+  <!-- XYChart: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/chart/xychart/xychart.html -->
+  <Style id="default" xsi:type="widgets.brease.XYChart"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    chartColor="#3D4345"
+    cursorTableBackColor="#262A2B"
+    cursorTableBorderColor="transparent"
+    cursorTableFontName="Arial"
+    cursorTableFontSize="12px"
+  disabledChartColor="#464D56" />
+
+</Styles>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Styles id="drawingStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!-- Ellipse: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/drawing/ellipse/ellipse.html -->
+  <Style id="default" xsi:type="widgets.brease.Ellipse"
+    backColor="#5D646D"
+    borderStyle="none"
+    borderWidth="0px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="white" xsi:type="widgets.brease.Ellipse"
+    backColor="#B9C4D0"
+    borderStyle="none"
+    borderWidth="0px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="black" xsi:type="widgets.brease.Ellipse"
+    backColor="#262A2B"
+    borderStyle="none"
+    borderWidth="0px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="green" xsi:type="widgets.brease.Ellipse"
+    backColor="#50EA71"
+    borderStyle="none"
+    borderWidth="0px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="orange" xsi:type="widgets.brease.Ellipse"
+    backColor="#EAAA50"
+    borderStyle="none"
+    borderWidth="0px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="red" xsi:type="widgets.brease.Ellipse"
+    backColor="#FF3C50"
+    borderStyle="none"
+    borderWidth="0px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="blue" xsi:type="widgets.brease.Ellipse"
+    backColor="#009EE3"
+    borderStyle="none"
+    borderWidth="0px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <!-- Line: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/drawing/line/line.html -->
+  <Style id="default" xsi:type="widgets.brease.Line"
+    lineCap="round"
+    lineColor="#5D646D"
+    lineWidth="1px"
+    margin="0px"
+  opacity="100%" />
+
+  <Style id="white" xsi:type="widgets.brease.Line"
+    lineCap="round"
+    lineColor="#B9C4D0"
+    lineWidth="1px"
+    margin="0px"
+  opacity="100%" />
+
+  <Style id="black" xsi:type="widgets.brease.Line"
+    lineCap="round"
+    lineColor="#262A2B"
+    lineWidth="1px"
+    margin="0px"
+  opacity="100%" />
+
+  <Style id="green" xsi:type="widgets.brease.Line"
+    lineCap="round"
+    lineColor="#50EA71"
+    lineWidth="1px"
+    margin="0px"
+  opacity="100%" />
+
+  <Style id="orange" xsi:type="widgets.brease.Line"
+    lineCap="round"
+    lineColor="#EAAA50"
+    lineWidth="1px"
+    margin="0px"
+  opacity="100%" />
+
+  <Style id="red" xsi:type="widgets.brease.Line"
+    lineCap="round"
+    lineColor="#FF3C50"
+    lineWidth="1px"
+    margin="0px"
+  opacity="100%" />
+
+  <Style id="blue" xsi:type="widgets.brease.Line"
+    lineCap="round"
+    lineColor="#009EE3"
+    lineWidth="1px"
+    margin="0px"
+  opacity="100%" />
+
+  <!-- Rectangle: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/drawing/rectangle/rectangle.html -->
+  <Style id="default" xsi:type="widgets.brease.Rectangle"
+    backColor="#5D646D"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="1px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="white" xsi:type="widgets.brease.Rectangle"
+    backColor="#B9C4D0"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="1px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="black" xsi:type="widgets.brease.Rectangle"
+    backColor="#262A2B"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="1px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="green" xsi:type="widgets.brease.Rectangle"
+    backColor="#50EA71"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="1px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="orange" xsi:type="widgets.brease.Rectangle"
+    backColor="#EAAA50"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="1px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="red" xsi:type="widgets.brease.Rectangle"
+    backColor="#FF3C50"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="1px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="blue" xsi:type="widgets.brease.Rectangle"
+    backColor="#009EE3"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="1px"
+    lineColor="transparent"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+</Styles>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Styles id="imageStyles" xmlns="http://www.br-automation.com/iat2015/styles/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!-- Image: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/image/image/image.html -->
+  <Style id="default" xsi:type="widgets.brease.Image"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="0px"
+    imageColor="#B9C4D0"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="dark" xsi:type="widgets.brease.Image"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="0px"
+    imageColor="#262A2B"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <Style id="disabled" xsi:type="widgets.brease.Image"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="0px"
+    imageColor="#70767D"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+  <!-- ImageList: https://help.br-automation.com/#/de/6/visualization/mappview/widgets/image/imagelist/imagelist.html -->
+  <Style id="default" xsi:type="widgets.brease.ImageList"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="0px"
+    imageColor="#B9C4D0"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+    <Style id="dark" xsi:type="widgets.brease.ImageList"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="0px"
+    imageColor="#262A2B"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+    <Style id="disabled" xsi:type="widgets.brease.ImageList"
+    backColor="transparent"
+    borderColor="transparent"
+    borderStyle="none"
+    borderWidth="0px"
+    cornerRadius="0px"
+    imageColor="#70767D"
+    margin="0px"
+    opacity="100%"
+    rotation="0deg"
+  shadow="none" />
+
+</Styles>
